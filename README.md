@@ -1,7 +1,7 @@
-# Daniil Koshelev
+# Даниил Кошелев
 
-Field software. ISS.
+ISS. Полевое ПО.
 
-I own the operator tools that go on the machine: live-USB disk imaging, factory PNR/OTK, SecurOS first-boot. Windows and Astra. No network on site. If the UI lies, someone drives to the object.
+Флешка Capture/Deploy, сервисная ПНР/ОТК, First Run SecurOS. Windows и Astra. На объекте интернета нет — интерфейс не имеет права врать.
 
-[Selected work](https://github.com/Lorn412/field-portfolio) · [Kiosk mock](https://lorn412.github.io/field-portfolio/demo.html)
+[Работы](https://github.com/Lorn412/field-portfolio) · [макет киоска](https://lorn412.github.io/field-portfolio/demo.html)
