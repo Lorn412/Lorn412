@@ -1,7 +1,7 @@
-# Д. Кошелев
+# Daniil Koshelev
 
-Полевые утилиты для объекта. Флешка, мастер, ПНР/ОТК. Astra и Windows.
+Field software. ISS.
 
-Не выкладываю боевые комплекты в открытый доступ. Витрина — [field-portfolio](https://github.com/Lorn412/field-portfolio).
+I own the operator tools that go on the machine: live-USB disk imaging, factory PNR/OTK, SecurOS first-boot. Windows and Astra. No network on site. If the UI lies, someone drives to the object.
 
-Если коротко по-английски: I make tools technicians can run without me on the call.
+[Selected work](https://github.com/Lorn412/field-portfolio) · [Kiosk mock](https://lorn412.github.io/field-portfolio/demo.html)
