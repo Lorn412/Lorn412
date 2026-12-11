@@ -1,7 +1,7 @@
 # Даниил Кошелев
 
-ISS. Полевое ПО.
+В ISS собираю то, с чем едут на объект.
 
-Флешка Capture/Deploy, сервисная ПНР/ОТК, First Run SecurOS. Windows и Astra. На объекте интернета нет — интерфейс не имеет права врать.
+ISSio — флешка, снять и накатить диск (Windows / Astra). Сервисная — ПНР и ОТК. First Run — мастер после прошивки образа SecurOS.
 
-[Работы](https://github.com/Lorn412/field-portfolio) · [макет киоска](https://lorn412.github.io/field-portfolio/demo.html)
+Не витрина стартапа, просто рабочее. [Сюда](https://github.com/Lorn412/field-portfolio).
