@@ -1,7 +1,5 @@
 # Даниил Кошелев
 
-В ISS собираю то, с чем едут на объект.
+ISS. ISSio (флешка Capture/Deploy), сервисная ПНР/ОТК, First Run SecurOS. Windows и Astra.
 
-ISSio — флешка, снять и накатить диск (Windows / Astra). Сервисная — ПНР и ОТК. First Run — мастер после прошивки образа SecurOS.
-
-Не витрина стартапа, просто рабочее. [Сюда](https://github.com/Lorn412/field-portfolio).
+[Работы](https://github.com/Lorn412/field-portfolio)
