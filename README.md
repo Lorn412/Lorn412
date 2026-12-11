@@ -1,5 +1,5 @@
-# Даниил Кошелев
+# Daniil Koshelev
 
-ISS. ISSio (флешка Capture/Deploy), сервисная ПНР/ОТК, First Run SecurOS. Windows и Astra.
+ISS. Field tools: ISSio (live USB capture/deploy), PNR/OTK service utility, SecurOS First Run. Windows and Astra.
 
-[Работы](https://github.com/Lorn412/field-portfolio)
+[Work](https://github.com/Lorn412/field-portfolio)
